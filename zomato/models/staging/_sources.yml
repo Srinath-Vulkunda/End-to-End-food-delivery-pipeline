@@ -1,0 +1,19 @@
+sources:
+  - name: raw
+    database: ZOMATO
+    schema: RAW
+    tables:
+      - name: restaurants
+        description: "Raw data for restaurants"
+      - name: users
+        description: "Raw data for users"
+      - name: food
+        description: "Raw data for food"
+      - name: menu 
+        description: "Raw data for menu"
+      - name: orders
+        description: "Raw data for orders"
+      - name: order_items
+        description: "Raw data for order_items"
+      - name: reviews
+        description: "Raw data for reviews"

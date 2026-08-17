@@ -1,0 +1,116 @@
+[0m21:24:41.070378 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9C066A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9E68FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9E68F9D0>]}
+
+
+============================== 21:24:41.081457 | 7522c20b-dddc-4e67-9a4b-ddf239598a55 ==============================
+[0m21:24:41.081457 [info ] [MainThread]: Running with dbt=1.12.0
+[0m21:24:41.082052 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\srina\\.dbt', 'invocation_command': 'dbt init zomato', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m21:24:41.163771 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\srina\.dbt
+[0m21:24:41.171905 [debug] [MainThread]: Starter project path: C:\Users\srina\AppData\Roaming\Python\Python313\site-packages\dbt\include\starter_project
+[0m21:24:41.244639 [info ] [MainThread]: Setting up your profile.
+[0m21:25:40.854195 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:25:40.854561 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:25:40.854975 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:37:07.844633 [info ] [MainThread]: Profile zomato written to C:\Users\srina\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m21:37:07.903531 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m21:37:07.905471 [info ] [MainThread]: dbt version: 1.12.0
+[0m21:37:07.906887 [info ] [MainThread]: python version: 3.13.1
+[0m21:37:07.907961 [info ] [MainThread]: python path: C:\Python313\python.exe
+[0m21:37:07.908862 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:37:08.056038 [info ] [MainThread]: Using profiles dir at C:\Users\srina\.dbt
+[0m21:37:08.057350 [info ] [MainThread]: Using profiles.yml file at C:\Users\srina\.dbt\profiles.yml
+[0m21:37:08.058171 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\srina\Desktop\My projects\cloud_dwh\zomato\dbt_project.yml
+[0m21:37:08.060926 [info ] [MainThread]: adapter type: snowflake
+[0m21:37:08.061633 [info ] [MainThread]: adapter version: 1.12.0
+[0m21:37:08.369750 [info ] [MainThread]: Configuration:
+[0m21:37:08.370486 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:37:08.371092 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:37:08.371656 [info ] [MainThread]: Required dependencies:
+[0m21:37:08.372647 [debug] [MainThread]: Executing "git --help"
+[0m21:37:08.497922 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:37:08.499200 [debug] [MainThread]: STDERR: "b''"
+[0m21:37:08.500173 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:37:08.501292 [info ] [MainThread]: Connection:
+[0m21:37:08.502218 [info ] [MainThread]:   account: MLYVTVF-CG66747
+[0m21:37:08.503641 [info ] [MainThread]:   user: SRINATHVULKUNDA
+[0m21:37:08.504669 [info ] [MainThread]:   database: ZOMATO
+[0m21:37:08.505697 [info ] [MainThread]:   warehouse: ZOMATO_WH
+[0m21:37:08.507496 [info ] [MainThread]:   role: DBT_ROLE
+[0m21:37:08.508515 [info ] [MainThread]:   schema: STAGING
+[0m21:37:08.509271 [info ] [MainThread]:   authenticator: None
+[0m21:37:08.510383 [info ] [MainThread]:   oauth_client_id: None
+[0m21:37:08.511340 [info ] [MainThread]:   query_tag: None
+[0m21:37:08.513017 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:37:08.516165 [info ] [MainThread]:   host: None
+[0m21:37:08.517076 [info ] [MainThread]:   port: None
+[0m21:37:08.517776 [info ] [MainThread]:   proxy_host: None
+[0m21:37:08.518497 [info ] [MainThread]:   proxy_port: None
+[0m21:37:08.519406 [info ] [MainThread]:   protocol: None
+[0m21:37:08.520172 [info ] [MainThread]:   connect_retries: 1
+[0m21:37:08.521935 [info ] [MainThread]:   connect_timeout: None
+[0m21:37:08.527770 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:37:08.528655 [info ] [MainThread]:   retry_all: False
+[0m21:37:08.529386 [info ] [MainThread]:   insecure_mode: False
+[0m21:37:08.530031 [info ] [MainThread]:   reuse_connections: True
+[0m21:37:08.530639 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:37:08.531149 [info ] [MainThread]:   workload_identity_provider: None
+[0m21:37:08.531579 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m21:37:08.532022 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m21:37:08.533156 [info ] [MainThread]: Registered adapter: snowflake=1.12.0
+[0m21:37:09.515413 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:37:09.523444 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:37:09.524582 [debug] [MainThread]: On debug: select 1 as id
+[0m21:37:09.525335 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:37:12.530531 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m21:37:12.531429 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m21:37:12.532264 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:37:12.534510 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:37:12.535745 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390100 (28000): Failed to connect to DB: MLYVTVF-CG66747.snowflakecomputing.com:443. Incorrect username or password was specified. [37f8ef15-8cef-4af2-8783-8e893dbcb7f9]
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:37:12.537083 [info ] [MainThread]: Your new dbt project "zomato" was created!
+Initialized new project in C:\Users\srina\Desktop\My projects\cloud_dwh\zomato\zomato
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:37:12.538077 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m21:37:12.542021 [debug] [MainThread]: Command `dbt init` succeeded at 21:37:12.541538 after 751.74 seconds
+[0m21:37:12.543371 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:37:12.544278 [debug] [MainThread]: On debug: No close available on handle
+[0m21:37:12.545046 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DABF2A9350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA9E4D3D10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DABF203680>]}
+[0m21:37:12.545898 [debug] [MainThread]: Flushing usage events
+[0m21:37:13.626245 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:52:12.566497 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015AEC1A63C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015AE9050B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015AEE7BFC50>]}
+
+
+============================== 20:52:12.584726 | dc55559d-a529-4173-bad1-b41ee302cb3e ==============================
+[0m20:52:12.584726 [info ] [MainThread]: Running with dbt=1.12.0
+[0m20:52:12.586462 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\srina\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m20:52:12.587940 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\srina\Desktop\My projects\cloud_dwh\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:52:12.590839 [debug] [MainThread]: Command `dbt run` failed at 20:52:12.590426 after 0.26 seconds
+[0m20:52:12.591591 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015AEEA04640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015AEE7E9C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015AEE9E9E10>]}
+[0m20:52:12.592565 [debug] [MainThread]: Flushing usage events
+[0m20:52:14.061163 [debug] [MainThread]: An error was encountered while trying to flush usage events
